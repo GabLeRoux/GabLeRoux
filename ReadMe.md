@@ -47,11 +47,11 @@ I speak `French`, `English`, and several programming languages.
   </tr>
 </table>
 
-## 🎮 [Rolal Vermin](https://royalvermin.com/en/)
+## 🎮 [Royal Vermin](https://royalvermin.com/en/)
 
 Check this out if you like crazy local multiplayer party games!
 
-[![Royal Vermin](http://img.youtube.com/vi/l569Mjrll8A/0.jpg)](http://www.youtube.com/watch?v=l569Mjrll8A "Royal Vermin")
+[![Royal Vermin](https://img.youtube.com/vi/l569Mjrll8A/0.jpg)](https://www.youtube.com/watch?v=l569Mjrll8A "Royal Vermin")
 
 ## 💬 Ask me about
 
@@ -68,7 +68,7 @@ Check this out if you like crazy local multiplayer party games!
 
     </td>
     <td valign="top" width="50%" align="center">
-    <img src="http://i.imgur.com/vkyufhy.png" alt="Y U NO UNIT TEST" width="360">
+    <img src="https://i.imgur.com/vkyufhy.png" alt="Y U NO UNIT TEST" width="360">
     </td>
   </tr>
 </table>
@@ -159,7 +159,7 @@ Ship with confidence.
 * Tools that make open source maintenance less painful
 * Small games, creative experiments, and collaborative projects
 
-## 📊 Some stats for your beatiful eyes
+## 📊 Some stats for your beautiful eyes
 
 <img src="https://streak-stats.demolab.com/?user=gableroux&theme=default&hide_border=false" alt="Streak Stats" />
 
